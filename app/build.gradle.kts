@@ -52,7 +52,7 @@ android {
     namespace = "me.iacn.biliroaming"
     compileSdk = 35
     buildToolsVersion = "35.0.0"
-    ndkVersion = "27.2.12479018"
+    ndkVersion = "29.0.14206865"
 
     buildFeatures {
         prefab = true
@@ -120,7 +120,7 @@ android {
     externalNativeBuild {
         cmake {
             path("src/main/jni/CMakeLists.txt")
-            version = "3.28.0+"
+            version = "4.1.0+"
         }
     }
 }
@@ -159,6 +159,7 @@ dependencies {
     implementation(libs.kotlin.coroutines.jdk)
     implementation(libs.androidx.documentfile)
     implementation(libs.cxx)
+    implementation(libs.okhttp)
 }
 
 val adbExecutable: String = androidComponents.sdkComponents.adb.get().asFile.absolutePath

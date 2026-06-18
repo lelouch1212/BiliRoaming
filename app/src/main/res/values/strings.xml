@@ -117,6 +117,8 @@
     <string name="comment_copy_title">去除长按复制</string>
     <string name="comment_copy_enhance_title">长按自由复制</string>
     <string name="comment_copy_enhance_summary">长按私信/评论/动态/视频简介时弹出自由选择对话框，需要开启“去除长按复制”</string>
+    <string name="copy_comment_title">评论自由复制</string>
+    <string name="copy_comment_summary">评论复制按钮可以自由复制</string>
     <string name="revert_live_room_feed_title">强制旧版直播间样式</string>
     <string name="revert_live_room_feed_summary">强制直播间使用旧版样式</string>
     <string name="block_video_ad_title">屏蔽视频下方推荐</string>
@@ -133,6 +135,8 @@
     <string name="force_th_comment_summary">强制开启串台的泰区评论弹幕（仅调试使用）</string>
     <string name="share_log_title">分享日志</string>
     <string name="share_log_summary">可能在旧版无效</string>
+    <string name="clear_hook_cache_title">清除hook缓存</string>
+    <string name="clear_hook_cache_summary">下次打开哔哩哔哩时强制重新扫描hook信息</string>
     <string name="replace_story_video_title">替换竖版视频</string>
     <string name="replace_story_video_summary">替换竖版视频为正常视频</string>
     <string name="customize_drawer_title">自定义我的页面</string>
@@ -311,4 +315,6 @@
     <string name="purify_story_video_ad_title">净化竖屏模式广告/推广</string>
     <string name="purify_story_video_ad_summary">有了这个，连第一关都看不到了😭</string>
     <string name="long_press_speed">长按播放速度设置</string>
+    <string name="skip_video_ad_title">跳过视频广告</string>
+    <string name="skip_video_ad_summary">一个简单的跳过视频广告功能，参考BilibiliSponsorBlock实现</string>
 </resources>

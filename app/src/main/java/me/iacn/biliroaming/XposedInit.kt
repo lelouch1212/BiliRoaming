@@ -15,6 +15,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.MainScope
 import kotlinx.coroutines.future.future
 import me.iacn.biliroaming.hook.*
+import me.iacn.biliroaming.hook.KotlinxJsonHook
 import me.iacn.biliroaming.utils.*
 import java.util.concurrent.CompletableFuture
 
@@ -88,6 +89,8 @@ class XposedInit : IXposedHookLoadPackage, IXposedHookZygoteInit {
                     startHook { CustomThemeHook(lpparam.classLoader) }
                     startHook { TeenagersModeHook(lpparam.classLoader) }
                     startHook { JsonHook(lpparam.classLoader) }
+                    startHook { GsonHook(lpparam.classLoader) }
+                    startHook { KotlinxJsonHook(lpparam.classLoader) }
                     startHook { ShareHook(lpparam.classLoader) }
                     startHook { AutoLikeHook(lpparam.classLoader) }
                     startHook { SettingHook(lpparam.classLoader) }
@@ -99,6 +102,7 @@ class XposedInit : IXposedHookLoadPackage, IXposedHookZygoteInit {
                     startHook { CoverHook(lpparam.classLoader) }
                     startHook { SubtitleHook(lpparam.classLoader) }
                     startHook { CopyHook(lpparam.classLoader) }
+                    startHook { CopyCommentHook(lpparam.classLoader) }
                     startHook { LiveRoomHook(lpparam.classLoader) }
                     startHook { QualityHook(lpparam.classLoader) }
                     startHook { DynamicHook(lpparam.classLoader) }
@@ -125,6 +129,7 @@ class XposedInit : IXposedHookLoadPackage, IXposedHookZygoteInit {
                     startHook { LiveQualityHook(lpparam.classLoader) }
                     startHook { StoryPlayerAdHook(lpparam.classLoader) }
                     startHook { LongPressSpeed(lpparam.classLoader) }
+                    startHook { SkipVideoAd(lpparam.classLoader) }
                 }
 
                 lpparam.processName.endsWith(":web") -> {
